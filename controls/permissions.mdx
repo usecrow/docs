@@ -1,16 +1,25 @@
 ---
 title: "Permissions"
-description: "Read only, Ask first, and Always Allow control what an Agent may do."
+description: "Understand when an Agent can act and how to control sending from connected accounts."
 ---
 
-Turnstone has three user-facing permission modes:
+In a regular chat, an Agent can make changes, such as editing a file, without
+asking you to approve each step. There's no permission mode to choose in the
+conversation.
 
-| Mode | Behavior |
-| --- | --- |
-| **Read only** | Allows inspection but blocks changes. |
-| **Ask first** | Pauses for approval when a change requires it. |
-| **Always Allow** | Removes ordinary approval pauses; sensitive connected-app actions may still require review. |
+Access to [connected apps](/concepts/connected-apps) is separate. Turnstone
+may ask you to connect an account, grant access, or review a message before
+sending it.
 
-Choose the mode from the conversation's permission control.
+## Manage sending from Gmail or Slack
 
-Access to [connected apps](/concepts/connected-apps) is separate.
+As the computer's owner, you can choose which Agents can send messages when
+you ask them to, without a separate review.
+
+1. Open **Settings → Connected Apps**.
+2. Choose **Manage** for the Gmail or Slack account.
+3. Under **Send without review**, turn the switch on for an Agent to allow
+   direct sending, or off to require review.
+
+These settings apply to chats. [Routines](/concepts/automations) use their own
+saved permissions.

@@ -1,22 +1,21 @@
 ---
-title: "Automations"
-description: "Automations schedule recurring work for an Agent and return each result to that Agent."
+title: "Routines"
+description: "Ask an Agent to do something once at a later time or on a recurring schedule."
 ---
 
-An **Automation** is recurring work owned by one Agent. Each run starts with
-clean execution context, and its result returns in a labeled Side Chat under the
-owning Agent.
+A **Routine** is a task an Agent runs on a schedule. For example, ask
+“Remind me to call Sam tomorrow at noon” or “Every Monday at 9 a.m., summarize
+last week's customer feedback.”
 
-## Create and manage Automations
+## Create and manage Routines
 
-- Open **Automations** in the current Agent's right drawer.
-- Create or edit recurring work from that panel.
-- Or ask the Agent to create, change, pause, resume, or delete an Automation.
+- Tell the Agent what to do and when.
+- Select the Agent's name in the conversation to open its panel, then choose
+  **Routines** to check the schedule.
+- Ask the same Agent to change, pause, resume, or delete a Routine.
 
-When an Agent proposes an Automation change, Turnstone shows a review card before
-applying it. The Agent cannot silently create or alter the schedule.
-
-<Warning>
-  Automations use Turnstone's in-app scheduler, not cron or Windows Task Scheduler.
-  They run only while Turnstone is alive.
-</Warning>
+<Note>
+  An Agent can create or change Routines as part of your request without a
+  separate confirmation. To run on time, Turnstone needs to be running on
+  the computer that hosts the Agent.
+</Note>
